@@ -1,0 +1,6 @@
+# robots.txt for https://syedebadlaishahqadri.netlify.app
+User-agent: *
+Disallow:
+
+# Optional: Sitemap to help search engines index faster
+Sitemap: https://syedebadlaishahqadri.netlify.app/sitemap.xml
